@@ -1,4 +1,4 @@
-# 🔄 Backup Tool AlphaInd
+# 🔄 Backup Tool
 
 Uma ferramenta robusta e modular para backup automatizado de bancos de dados SQL Server, desenvolvida especificamente para o ambiente AlphaInd.
 
