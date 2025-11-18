@@ -129,6 +129,4 @@ Lucas Cavalcante dos Santos
 ## 🙏 Agradecimentos
 
 Curso de Graduação em Análise e Desenvolvimento de Sistemas através da Universidade de Fortaleza (UNIFOR)
-Ministério do Turismo do Brasil pelos dados abertos
-Comunidade Streamlit pelas excelentes ferramentas
 Comunidade Python pelo ecossistema robusto
