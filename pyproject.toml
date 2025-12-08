@@ -1,7 +1,7 @@
 [project]
-name = "rebualf-backup"
+name = "backup_bdsql"
 version = "0.1.0"
-description = "Ferramenta de backup segura para banco AlphaInd"
+description = "Ferramenta de backup segura para banco de dados"
 authors = [
     {name = "Lucas Cavalcante dos Santos",email = "cavalcanteprofissional@outlook.com"}
 ]
@@ -22,7 +22,7 @@ dependencies = [
 ]
 
 [tool.poetry]
-packages = [{include = "rebualf", from = "src"}]
+packages = [{include = "bd", from = "src"}]
 
 [build-system]
 requires = ["poetry-core>=2.0.0,<3.0.0"]

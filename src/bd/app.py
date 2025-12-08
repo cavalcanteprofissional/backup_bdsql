@@ -3,13 +3,13 @@ try:
     from .core.backup import BackupManager
     print("✅ Imports relativos funcionaram!")
 except ImportError:
-    from src.rebualf.core.database import DatabaseManager
-    from src.rebualf.core.backup import BackupManager
+    from src.bd.core.database import DatabaseManager
+    from src.bd.core.backup import BackupManager
     print("✅ Imports absolutos funcionaram!")
 
 def main():
     print("=" * 60)
-    print("🚀 BACKUP TOOL - ALPHAIND DATABASE")
+    print("🚀 BACKUP TOOL - DATABASE")
     print("=" * 60)
     
     # Testar conexão

@@ -1,4 +1,4 @@
-# src/rebualf/core/database.py - VERSÃO CORRIGIDA
+# src/bd/core/database.py
 import pyodbc
 import pandas as pd
 
@@ -10,13 +10,13 @@ except ImportError as e:
     print(f"❌ Erro no import relativo: {e}")
     # Fallback para valores hardcoded
     class FallbackSettings:
-        DB_SERVER = 'db-rebualf.ddns.net,30201'
-        DB_DATABASE = 'AlphaInd'
-        DB_USERNAME = 'Rebualf'
-        DB_PASSWORD = 'Reb@2025#'
-        DB_DRIVER = 'SQL Server'
-        BACKUP_CHUNK_SIZE = 5000
-        BACKUP_MAX_ROWS = 100000
+        DB_SERVER = os.getenv('DB_SERVER', 'localhost')
+        DB_DATABASE = os.getenv('DB_DATABASE', 'master')
+        DB_USERNAME = os.getenv('DB_USERNAME', 'sa')
+        DB_PASSWORD = os.getenv('DB_PASSWORD', '')
+        DB_DRIVER = os.getenv('DB_DRIVER', 'SQL Server')
+        BACKUP_CHUNK_SIZE = int(os.getenv('BACKUP_CHUNK_SIZE', 5000))
+        BACKUP_MAX_ROWS = int(os.getenv('BACKUP_MAX_ROWS', 100000))
     
     settings = FallbackSettings()
     print("✅ Usando configurações fallback")

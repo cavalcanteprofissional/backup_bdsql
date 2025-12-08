@@ -1,4 +1,4 @@
-# src/rebualf/__main__.py
+# src/bd/__main__.py
 from .app import main
 
 if __name__ == "__main__":

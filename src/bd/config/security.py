@@ -11,7 +11,7 @@ class EncryptionManager:
         self.fernet = self._create_fernet(settings.ENCRYPTION_KEY.encode())
     
     def _create_fernet(self, password: bytes) -> Fernet:
-        salt = b'rebualf_backup_salt_2024'
+        salt = b'bd_backup_salt_2024'
         kdf = PBKDF2HMAC(
             algorithm=hashes.SHA256(),
             length=32,

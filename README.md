@@ -1,6 +1,6 @@
 # 🔄 Backup Tool
 
-Uma ferramenta robusta e modular para backup automatizado de bancos de dados SQL Server, desenvolvida especificamente para o ambiente AlphaInd.
+Uma ferramenta robusta e modular para backup automatizado de bancos de dados SQL Server.
 
 ## ✨ Funcionalidades
 
@@ -25,7 +25,7 @@ Uma ferramenta robusta e modular para backup automatizado de bancos de dados SQL
 - Estrutura de pastas e arquivos
    ```bash
    backup_bdsql/
-    ├── 📁 src/rebualf/
+    ├── 📁 src/bd/
     │ ├── 📁 config/
     │ │ ├── init.py
     │ │ ├── settings.py # Configurações da aplicação
@@ -47,7 +47,6 @@ Uma ferramenta robusta e modular para backup automatizado de bancos de dados SQL
 - Python 3.8 ou superior
 - Poetry instalado globalmente
 - ODBC Driver 17+ for SQL Server
-- Acesso ao banco AlphaInd
 
 ### Passo 01
 - Clone e Acesse o Projeto
@@ -88,11 +87,11 @@ Uma ferramenta robusta e modular para backup automatizado de bancos de dados SQL
 ## 🚀 Como Usar
 - Backup Completo
     ```bash
-    poetry run python -m src.rebualf.app
+    poetry run python -m src.bd.app
 
 - Execução Alternativa
     ```bash
-    poetry run python src/rebualf/app.py
+    poetry run python src/bd/app.py
 
 ## 🔒 Segurança
 - Credenciais: Armazenadas em variáveis de ambiente
@@ -103,18 +102,18 @@ Uma ferramenta robusta e modular para backup automatizado de bancos de dados SQL
 # 📈 Monitoramento
 - O sistema gera métricas detalhadas em backup_metadata.json:
     ```bash
-    "start_time": "2024-11-27T14:30:22",
-    "total_tables": 45,
-    "exported_tables": 45,
-    "total_records": 84692,
+    "start_time": "ano-mês-diaThora:minutos:segundos",
+    "total_tables": x,
+    "exported_tables": x,
+    "total_records": x,
     "errors": [],
-    "backup_duration": "0:02:15"
+    "backup_duration": "hora:minutos:segundos"
 
 ## 🤝 Contribuindo
 - Siga a estrutura modular existente
 - Use imports relativos dentro do pacote
 - Mantenha a compatibilidade com Python 3.8+
-- Teste com poetry run python -m src.rebualf.app
+- Teste com poetry run python -m src.bancodedados.app
 
 ## 📄 Licença
 
