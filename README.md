@@ -62,8 +62,8 @@ Uma ferramenta robusta e modular para backup automatizado de bancos de dados SQL
 ### Passo 03
 - Configure o Ambiente
     ```bash
-    # Copie o arquivo de exemplo
-    cp .env.example .env
+    # Crie o arquivo .env
+    touch .env
     # Edite com suas credenciais
     nano .env
 
